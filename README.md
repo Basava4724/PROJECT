@@ -42,9 +42,6 @@ A web-based Smart Exam Allocator designed to simplify examination scheduling, cl
 - HTML5
 - CSS3
 
-### Backend
-- Java (JDBC)
-
 ### Database
 - MySQL
 

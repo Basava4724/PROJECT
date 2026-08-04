@@ -204,8 +204,8 @@ This project is developed for educational purposes.
 
 ## 👨‍💻 Developed By
 
-**Basava Reddy**
-**Athmi-S**
+**Basava Reddy**,
+**Athmi-S**,
 **Lahari**
 
 Sahyadri College of Engineering and Management

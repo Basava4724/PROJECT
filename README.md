@@ -28,7 +28,7 @@ A web-based Smart Exam Allocator designed to simplify examination scheduling, cl
 - Automatic conflict detection
 - Smart classroom allocation
 - Faculty workload balancing
-- AI Assistant for scheduling support
+
 
 ---
 

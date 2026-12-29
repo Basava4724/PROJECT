@@ -1,10 +1,10 @@
-# 🎓 Smart Exam Allocator
+#  Smart Exam Allocator
 
 A web-based Smart Exam Allocator designed to simplify examination scheduling, classroom allocation, faculty invigilation assignment, and conflict detection. The system helps educational institutions automate the exam management process while ensuring fairness, transparency, and efficient resource utilization.
 
 ---
 
-## 📌 Features
+## Features
 
 ### 👨‍💼 Admin Module
 - Secure admin login
